@@ -1,0 +1,32 @@
+{
+  "name": "@local/dsh-blockbench-control",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Control the Blockbench desktop model editor (4.x and 5.x) from DeepSeek Harness: launch, inspect and edit projects, cubes and textures, save/export models, take screenshots.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laomushi91786767/DSH-blockbench.git"
+  },
+  "homepage": "https://github.com/laomushi91786767/DSH-blockbench#readme",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "lib/*.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

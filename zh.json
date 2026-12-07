@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blockbench 控制器",
+    "description": "通过 DevTools 端口启动并操控 Blockbench 3D 模型编辑器（支持 4.x 与 5.x，可经快捷方式定位便携安装）：新建项目与方块、应用纹理、查看大纲、保存/导出模型、截图，并可执行任意 Blockbench API 调用。"
+  }
+}

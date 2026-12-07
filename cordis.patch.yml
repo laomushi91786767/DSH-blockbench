@@ -1,0 +1,11 @@
+# Blockbench Control — bundle patch
+#
+# Mounts the in-workspace Blockbench control plugin into this Harness profile.
+# The plugin adds the model-facing blockbench_* tools; it needs no Blockbench-side plugin,
+# it only talks to a Blockbench window started with --remote-debugging-port.
+- insert:
+    - id: blockbench-control
+      name: '@local/dsh-blockbench-control'
+      config:
+        port: 9222
+        outputDir: blockbench

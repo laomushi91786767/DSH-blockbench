@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Blockbench Control",
+    "description": "Launches and controls the Blockbench 3D model editor (4.x and 5.x, including portable installs found through its shortcuts) through its DevTools port: create projects and cubes, apply textures, inspect the outliner, save/export models, take screenshots and run any Blockbench API call."
+  }
+}
